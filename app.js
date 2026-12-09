@@ -30,7 +30,7 @@
       '<div class="gateCard">' +
       '<div class="gateBrand">🐋 鲸鱼背单词</div>' +
       '<div class="gateSub">请输入卖家给你的访问口令</div>' +
-      '<input class="gateInput" id="gateInput" placeholder="例如 WHALE-8888" autocomplete="off" autocapitalize="characters">' +
+      '<input class="gateInput" id="gateInput" placeholder="输入 8 位数字口令" inputmode="numeric" autocomplete="off">' +
       '<button class="gateBtn" id="gateBtn">进入</button>' +
       '<div class="gateMsg" id="gateMsg">' + (msg || '') + '</div>' +
       '<div class="gateFoot">口令仅限本人使用 · 一台设备</div>' +
